@@ -18,9 +18,13 @@ I compete in hackathons, help run tech clubs, and teach machine learning on the 
 
 **Stack**
 
-`React` &nbsp;·&nbsp; `Next.js` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `TailwindCSS` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Bootstrap`  
-`Python` &nbsp;·&nbsp; `Flask` &nbsp;·&nbsp; `Flutter` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `MySQL` &nbsp;·&nbsp; `Prisma`  
-`scikit-learn` &nbsp;·&nbsp; `NumPy` &nbsp;·&nbsp; `Pandas` &nbsp;·&nbsp; `Matplotlib` &nbsp;·&nbsp; `Plotly` &nbsp;·&nbsp; `SciPy`
+<br/>
+
+![](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,bootstrap&perline=7)
+
+![](https://skillicons.dev/icons?i=python,flask,flutter,postgres,mysql,prisma&perline=7)
+
+![](https://skillicons.dev/icons?i=sklearn,numpy,pytorch,figma,git,github,vscode&perline=7)
 
 ---
 
