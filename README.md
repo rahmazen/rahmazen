@@ -9,7 +9,7 @@ R A H M A   Z E N D A O U I
 **Frontend Developer  ·  AI Engineer  ·  Data Analyst**
 
 Frontend developer and AI & Data Analyst. I build clean, functional interfaces  
-and ML-powered systems — sometimes both in the same project.  
+and ML-powered systems, sometimes both in the same project.  
 I compete in hackathons, help run tech clubs, and teach machine learning on the side.
 
 <br/>
