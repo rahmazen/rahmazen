@@ -44,7 +44,7 @@ I compete in hackathons, help run tech clubs, and teach machine learning on the 
 
 ![](https://github-readme-stats.shion.dev/api?username=rahmazen&theme=dark&hide_border=true&include_all_commits=true&count_private=true&hide_title=true)
 
-![](https://streak-stats.demolab.com/?user=rahmazen&theme=dark&hide_border=true)
+
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rahmazen&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide_title=true)
 
